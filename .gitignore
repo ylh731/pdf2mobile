@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# pdf2mobile runtime cache & local outputs
+.pdf2mobile_cache/
+*.chunk.pdf
+*.chunk.json
+*.tmp.pdf
+*.tmp.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
